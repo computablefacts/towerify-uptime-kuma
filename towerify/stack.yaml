@@ -1,0 +1,9 @@
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:2
+    ports:
+      - target: 3001
+        published: __PORT__
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data

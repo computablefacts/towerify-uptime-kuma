@@ -1,0 +1,4 @@
+name: twr-uptime-kuma
+type: static
+config:
+  stackfile: ./towerify/stack.yaml
